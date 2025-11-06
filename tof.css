@@ -1,0 +1,107 @@
+/* Container projet */
+body {
+    background-color: #e0f7fa;
+    margin: 0;
+    padding: 0;
+}
+#fashionhub {
+    background: linear-gradient(to bottom right, #abd1dd, #729fb6);
+    padding: 30px;
+    border-radius: 15px;
+    margin: 40px auto;
+    max-width: 900px;
+    text-align: center;
+}
+
+.project-hero {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.project-hero:hover {
+    transform: scale(1.03);
+}
+
+/* Slider */
+.slider {
+    position: relative;
+    max-width: 100%;
+    margin: 20px 0;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slider img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Buttons slider */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 12px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.5);
+    transform: translateY(-50%);
+    user-select: none;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+/* Product cards */
+.product-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.product {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 10px;
+    width: 180px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.product h4 {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+.product p {
+    color: #0d6efd;
+    font-weight: bold;
+}
